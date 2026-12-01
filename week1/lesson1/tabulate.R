@@ -1,5 +1,5 @@
 # votes <- read.table('votes.csv', sep = ",", header = TRUE)
-votes <- read.csv("votes.csv") # read.csv() defaults sep = ",", header =T RUE
+votes <- read.csv("votes.csv") # read.csv() defaults sep = ",", header = TRUE
 
 # dataframe[row, column]
 print(paste("Total poll:", sum(votes$poll)))
