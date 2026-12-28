@@ -1,3 +1,4 @@
+# load csv
 votes <- read.csv('votes.csv')
 
 View(votes)
@@ -27,6 +28,5 @@ votes <- read.csv('votes.csv')
 by_candidate <- apply(votes, MARGIN = 1, FUN = sum) # sum by row
 by_method <- apply(votes, MARGIN = 2, FUN = sum) # sum by col
 
-?sort()
 # sort(df, decreasing = FALSE, na.last = NA)
 sort(by_candidate, decreasing = TRUE)

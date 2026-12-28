@@ -10,11 +10,11 @@ Q3$quarter <- "Q3"
 Q4 <- read.csv('Q4.csv')
 Q4$quarter <- "Q4" 
 
-#rbind() -> row-bind / stack rows (Eg. Q1 top, Q2 below, etc.)
+# rbind() -> row-bind / stack rows (Eg. Q1 top, Q2 below, etc.)
 sales <- rbind(Q1, Q2, Q3, Q4)
 
 colnames(sales)
 
-#ifelse(test, yes, no) -> test : logical exp., yes : label if TRUE, no : label if FALSE
+# ifelse(test, yes, no) -> test : logical exp., yes : label if TRUE, no : label if FALSE
 sales$value <- ifelse(sales$sale_amount > 100, "High Value", "Regular")
 View(sales)
